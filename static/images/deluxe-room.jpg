@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Default Room Image</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            color: #666;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            border: 2px dashed #ccc;
+        }
+        .placeholder {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="placeholder">
+        <h3>🏨 Hotel Room</h3>
+        <p>Image not available</p>
+        <small>Default placeholder</small>
+    </div>
+</body>
+</html>
